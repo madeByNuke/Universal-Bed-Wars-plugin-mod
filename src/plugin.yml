@@ -1,0 +1,35 @@
+name: UniversalBedWarsPlugin
+version: '1.1'
+main: com.mbn.USPBWP.main
+api-version: 1.8
+commands:
+  spawnbot:
+    description: Spawns the blue bot at the blue base spawn area.
+    usage: /spawnbot blue
+  setupgame:
+    description: Spawns the blue generator armor stand.
+    usage: /setupgame
+  repair:
+    description: Cleans the arena of all player-placed blocks.
+    usage: /repair
+  spawnshop:
+    description: Spawns the item shop villager.
+    usage: /spawnshop
+  reset:
+      description: Ends the current match and returns everyone to the lobby.
+      usage: /reset
+  botai:
+      description: Shows every bot's goal, or sets a personality.
+      usage: /botai [team personality]
+  botdiff:
+    description: Show or set bot difficulty.
+    usage: /botdiff [easy|normal|hard|expert]
+  botperf:
+    description: Show how much server time the bot logic uses.
+    usage: /botperf [reset]
+  scan:
+      description: Show the island scan (islands, thermal weights, bridges)
+      usage: /scan [info|show|weight|bridge test|bridge all|reset|rescan]
+  detect:
+    description: Detect flat areas on every island (thermal view)
+    usage: /detect flat areas

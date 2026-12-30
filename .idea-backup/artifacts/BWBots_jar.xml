@@ -1,0 +1,9 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="BWBots:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/BWBots_jar</output-path>
+    <root id="archive" name="BWBots.jar">
+      <element id="module-output" name="BWBots" />
+      <element id="file-copy" path="$PROJECT_DIR$/src/plugin.yml" />
+    </root>
+  </artifact>
+</component>
